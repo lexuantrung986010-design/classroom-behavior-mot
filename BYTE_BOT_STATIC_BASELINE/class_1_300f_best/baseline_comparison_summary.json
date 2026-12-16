@@ -1,0 +1,62 @@
+[
+  {
+    "method": "B1: ByteTrack (Gốc)",
+    "boxes": 2050,
+    "box_per_f": 6.833,
+    "unique_ids": 21,
+    "short_le2": 1,
+    "internal_gaps": 71,
+    "mean_len_f": 97.62,
+    "span_cov_pct": 96.49,
+    "jitter_px": 0.405,
+    "cls_changes": 28,
+    "change_rate_pct": 1.386,
+    "tracker_ms_f": 1.548,
+    "fps": 66.88
+  },
+  {
+    "method": "B2: BoT-SORT (Gốc + GMC)",
+    "boxes": 2070,
+    "box_per_f": 6.9,
+    "unique_ids": 20,
+    "short_le2": 1,
+    "internal_gaps": 91,
+    "mean_len_f": 103.5,
+    "span_cov_pct": 96.01,
+    "jitter_px": 0.362,
+    "cls_changes": 24,
+    "change_rate_pct": 1.176,
+    "tracker_ms_f": 16.079,
+    "fps": 33.15
+  },
+  {
+    "method": "B3: Byte-BoT Core (Ngưỡng gốc)",
+    "boxes": 2090,
+    "box_per_f": 6.967,
+    "unique_ids": 19,
+    "short_le2": 1,
+    "internal_gaps": 111,
+    "mean_len_f": 110.0,
+    "span_cov_pct": 95.45,
+    "jitter_px": 0.366,
+    "cls_changes": 25,
+    "change_rate_pct": 1.214,
+    "tracker_ms_f": 1.601,
+    "fps": 65.98
+  },
+  {
+    "method": "B4: Byte-BoT Baseline (Chốt)",
+    "boxes": 2217,
+    "box_per_f": 7.39,
+    "unique_ids": 18,
+    "short_le2": 1,
+    "internal_gaps": 32,
+    "mean_len_f": 123.17,
+    "span_cov_pct": 98.93,
+    "jitter_px": 0.388,
+    "cls_changes": 38,
+    "change_rate_pct": 1.731,
+    "tracker_ms_f": 1.683,
+    "fps": 64.18
+  }
+]
